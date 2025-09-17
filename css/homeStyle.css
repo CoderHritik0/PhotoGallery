@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap");
+
+* {
+    font-family: "Poppins", sans-serif;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+.fa.fa-angle-down {
+    margin-left: 2px;
+}
+
+body {
+    background-color: #e2e2e2;
+}
+
+footer.foot {
+    color: black;
+    position: absolute;
+    bottom: 0;
+    /* padding: 0; */
+    /* background-color: #e2e2e2; */
+    width: 100%;
+    z-index: -1;
+}
+
+.homepage-2-pagination .wide-container .slider-click-label {
+    color: grey;
+}
+
+.homepage-2-pagination .wide-container .slider-click-label.active {
+    color: black;
+}
+
+.homepage-2-pagination .wide-container .slider-click-label::after {
+    background-color: grey;
+}
+
+.slide-text-label.right.hidden-sm.hidden-xs>.rotate {
+    -webkit-transform: translateX(-50%) translateY(-50%) rotate(+90deg);
+}
+
+.slide-text-label.left.hidden-sm.hidden-xs>.rotate {
+    -webkit-transform: translateX(-50%) translateY(-50%) rotate(-90deg);
+}
+
+header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    /* color: white; */
+    /* background-image: linear-gradient(to top, rgba(255,0,0,0), black); */
+}
+
+nav>ul>li>a {
+    color: black;
+    text-transform: lowercase;
+    font-size: 22px;
+}
+
+.pagination-container {
+    margin-top: 20px;
+}
+
+.pagination-container ul {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.pagination-container ul li {
+    display: inline-block;
+}
+
+.slider-click-label {
+    color: grey;
+}
+
+.slider-click-label.active {
+    color: black;
+}
+
+nav>ul>li>a:hover {
+    color: black;
+}
+
+nav>ul>li>a:after {
+    background: none repeat scroll 0 0 transparent;
+    bottom: 0;
+    content: "";
+    display: block;
+    height: 2px;
+    left: 50%;
+    position: absolute;
+    background: black;
+    transition: width 0.3s ease 0s, left 0.3s ease 0s;
+    width: 0;
+}
+
+nav>ul>li>a:hover:after {
+    width: 100%;
+    left: 0;
+}
+
+.navLoginBtn::after {
+
+    background: transparent;
+}
+.simple-article h2, .h2 {
+    margin-top: 0;
+    font-size: 60px;
+    line-height: 1em;
+}
+.profile::after {
+    background-color: transparent;
+}
+
+@media (max-width: 991px) {
+    .navigation-wrapper {
+        background: white;
+    }
+
+    nav>ul>li>a:hover+ul {
+        display: block;
+    }
+    nav ul li i.fa.fa-angle-down {
+        display: none;
+    }
+}
